@@ -57,17 +57,17 @@ format of the XML file is the following:
 
 * servers: Servers list.
  * server: Server ID.
-  * port: Server port.
-  * paths: List of paths.
-   * path: It specifies the path in which the clients try to connect and the WebSocket port of collectors.
-    * formulas: List of formulas.
-     * value.prev: the previous value of a variable.
-     * value.time: the time in which a variable was generated.
-     * value.mathFormula: formula that will be applied to a set of variables.
-     * value.before: the value that a variable had some time ago.
-     * value.constant: the previous constant value of a variable
-     * value.rename: it renames a variable.
-     * value.reset: it resets a variable.
+   * port: Server port.
+     * paths: List of paths.
+       * path: It specifies the path in which the clients try to connect and the WebSocket port of collectors.
+         * formulas: List of formulas.
+           * value.prev: the previous value of a variable.
+           * value.time: the time in which a variable was generated.
+           * value.mathFormula: formula that will be applied to a set of variables.
+           * value.before: the value that a variable had some time ago.
+           * value.constant: the previous constant value of a variable
+           * value.rename: it renames a variable.
+           * value.reset: it resets a variable.
 
 There are two examples of this configuration file: proxy.xml-1_pair_of_optimizers (default) and proxy.xml-3_pairs_of_optimizers.
 
