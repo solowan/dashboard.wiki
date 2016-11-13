@@ -1,4 +1,4 @@
-### Contents ([wiki home](Home))
+### Dashboard wiki contents ([wiki home](Home))
 
 [Solowan wiki home](https://github.com/solowan/solowan/wiki)
 
