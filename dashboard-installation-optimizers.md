@@ -7,10 +7,8 @@ Follow the next steps in the machines where OpenNOP-SoloWAN daemon runs to insta
         git clone https://github.com/centeropenmiddleware/solowan-dashboard.git
 
 1. Install required packages:
-
-   * For Debian / Ubuntu:
-
-           apt-get install nodejs sysstat
+* For Debian / Ubuntu:
+    apt-get install nodejs sysstat
 
    * For RedHat / Fedora / CentOS:
 
