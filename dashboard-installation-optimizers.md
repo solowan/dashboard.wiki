@@ -3,9 +3,7 @@
 Follow the next steps in the machines where OpenNOP-SoloWAN daemon runs to install the modules that allow you to recover statistics (collector module) and execute commands (management module):
 
 1. Download code from git repository:
-
         git clone https://github.com/centeropenmiddleware/solowan-dashboard.git
-
 1. Install required packages:
 
         For Debian / Ubuntu:
