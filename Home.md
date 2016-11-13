@@ -10,8 +10,13 @@ experiment with open-source based WAN optimization solutions.
 
 The table of contents is the following:
 1. Installation
+
 i. [Optimizers](dashboard-installation-optimizers)
+
 ii. [Server](dashboard-installation-server)
+
 1. [Views](dashboard-views)
+
 1. [License](dashboard-license)
+
 1. [References](dashboard-references)
