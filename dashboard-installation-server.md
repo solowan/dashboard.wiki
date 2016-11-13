@@ -94,6 +94,4 @@ network traffic.
 * management: View that allows you to execute commands remotely.
 
 There are two examples of this configuration file: views.properties-1_pair_of_optimizers (default)
-Installation Server · centeropenmiddleware/solow... https://webcache.googleusercontent.com/search...
-2 de 3 13/11/16 02:01
-and views.properties-3_pairs_of_optimizers
+and views.properties-3_pairs_of_optimizers.
