@@ -6,7 +6,7 @@ Follow the next steps in the machines where OpenNOP-SoloWAN daemon runs to insta
 
       `git clone https://github.com/centeropenmiddleware/solowan-dashboard.git`
 
-    `apt-get install autoconf autogen build-essential iptables libnetfilter-queue-dev libreadline-dev psmisc`
+    `git clone https://github.com/solowan/solowan.git`
 
 1. Install required packages:
 
