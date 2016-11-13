@@ -32,7 +32,7 @@ Follow the next steps in the machines where OpenNOP-SoloWAN daemon runs to insta
 
 **Configuration file of Collector Module (optimizers/collector/conf/conf.json)**
 
-You can edit this file to gather other data that will be process by the server. The format of the JSON file is the following:
+You can edit this file to gather other data that will be processed by the server. The format of the JSON file is the following:
 
     port: Port in which the data is served.
     serverConnections: List of paths in which the clients try to connect.
