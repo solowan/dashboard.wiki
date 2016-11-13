@@ -8,16 +8,17 @@ Follow the next steps in the machines where OpenNOP-SoloWAN daemon runs to insta
 
 1. Install required packages:
     
-      apt-get install nodejs sysstat    # for Debian/Ubuntu
-      yum install nodejs sysstat        # for RedHat/Fedora/CentOS
+      `apt-get install nodejs sysstat    # for Debian/Ubuntu`
+
+      `yum install nodejs sysstat        # for RedHat/Fedora/CentOS`
 
 1. Copy scripts to install and read specifics flows in one optimizer (optimizer1):
 
-      cp ./solowan-dashboard/optimizers/optimizer1/* /usr/local/sbin/
+      `cp ./solowan-dashboard/optimizers/optimizer1/* /usr/local/sbin/`
 
 1. Copy scripts to install and read specifics flows in another optimizer (optimizer2):
 
-    cp ./solowan-dashboard/optimizers/optimizer2/* /usr/local/sbin/
+    `cp ./solowan-dashboard/optimizers/optimizer2/* /usr/local/sbin/`
 
 1. Run collector and management modules:
 
