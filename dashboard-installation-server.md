@@ -36,13 +36,13 @@ enable CORS:
         192.168.0.1 o1
         192.168.1.1 o2
 
-Otherwise, you have to modify server/proxy/conf/proxy.xml with the optimizers IP Addresses.
+  Otherwise, you have to modify server/proxy/conf/proxy.xml with the optimizers IP Addresses.
 
 1. Customize /etc/hosts of client with server IP Address. For example, if server is located at 192.168.100.1, it is necessary to add this entry to /etc/hosts:
 
         192.168.100.1 sta
 
-Otherwise, you have to modify server/html/props/views.properties with the server IP Address.
+  Otherwise, you have to modify server/html/props/views.properties with the server IP Address.
 
 1. Run statistics server with SoloWAN Dashboard:
 
@@ -50,25 +50,28 @@ Otherwise, you have to modify server/html/props/views.properties with the server
         ./solowan-dashboard/server/proxy/bin/install.sh
         ./solowan-dashboard/server/proxy/bin/statistics-proxy-service start
 
-1. Configuration file of Proxy Module (server/proxy/conf/proxy.xml). You can edit this file to process the data gathered by the collectors and send it to the clients. The
+**Configuration file of Proxy Module (server/proxy/conf/proxy.xml)**
+
+You can edit this file to process the data gathered by the collectors and send it to the clients. The
 format of the XML file is the following:
-servers: Servers list.
-server: Server ID.
-port: Server port.
-paths: List of paths.
-path: It specifies the path in which the clients try to connect and the WebSocket
-port of collectors.
-formulas: List of formulas.
-value.prev: the previous value of a variable.
-value.time: the time in which a variable was generated.
-value.mathFormula: formula that will be applied to a set of variables.
-value.before: the value that a variable had some time ago.
-value.constant: the previous constant value of a variable
-value.rename: it renames a variable.
-value.reset: it resets a variable.
-There are two examples of this configuration file: proxy.xml-1_pair_of_optimizers (default) and
-proxy.xml-3_pairs_of_optimizers.
-Configuration file of HTML Module (server/html/props/views.properties)
+
+* servers: Servers list.
+** server: Server ID.
+*** port: Server port.
+*** paths: List of paths.
+**** path: It specifies the path in which the clients try to connect and the WebSocket port of collectors.
+***** formulas: List of formulas.
+****** value.prev: the previous value of a variable.
+****** value.time: the time in which a variable was generated.
+****** value.mathFormula: formula that will be applied to a set of variables.
+****** value.before: the value that a variable had some time ago.
+****** value.constant: the previous constant value of a variable
+****** value.rename: it renames a variable.
+****** value.reset: it resets a variable.
+
+There are two examples of this configuration file: proxy.xml-1_pair_of_optimizers (default) and proxy.xml-3_pairs_of_optimizers.
+
+**Configuration file of HTML Module (server/html/props/views.properties)**
 You can edit this file to customize the dashboard that will be load in the client browser. The format
 of the file is the following:
 munin_history: View that shows the images that the Munin Server generates.
