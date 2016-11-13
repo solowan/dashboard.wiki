@@ -1,4 +1,4 @@
-### Dashboard content ([home](Home))
+**Dashboard content** ([home](Home))
 
 [Solowan wiki home](https://github.com/solowan/solowan/wiki)
 
