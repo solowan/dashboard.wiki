@@ -4,17 +4,14 @@ Follow the next steps in the machines where OpenNOP-SoloWAN daemon runs to insta
 
 1. Download code from git repository:
 
-        git clone https://github.com/centeropenmiddleware/solowan-dashboard.git
+    git clone https://github.com/centeropenmiddleware/solowan-dashboard.git
 
 1. Install required packages:
- * For Debian / Ubuntu:
-    apt-get install nodejs sysstat
+    
+    apt-get install nodejs sysstat    # for Debian/Ubuntu
+    yum install nodejs sysstat        # for RedHat/Fedora/CentOS
 
-   * For RedHat / Fedora / CentOS:
-
-           yum install nodejs sysstat
-
-    Copy scripts to install and read specifics flows in one optimizer (optimizer1):
+1. Copy scripts to install and read specifics flows in one optimizer (optimizer1):
 
     cp ./solowan-dashboard/optimizers/optimizer1/* /usr/local/sbin/
 
