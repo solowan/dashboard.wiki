@@ -17,7 +17,7 @@ statistics from optimizers:
 
 1. Copy HTML code to Apache Server:
 
-    cp -dr solowan-dashboard/server/html/* /var/www/html/
+        cp -dr solowan-dashboard/server/html/* /var/www/html/
 
 1. Configure Apache Server:
 
@@ -29,27 +29,28 @@ statistics from optimizers:
 1. Add the next line in VirtualHost section of /etc/apache2/sites-enabled/000-default.conf to
 enable CORS:
 
-    Header set Access-Control-Allow-Origin "*"
+        Header set Access-Control-Allow-Origin "*"
 
 1. Customize /etc/hosts of server with optimizers IP Addresses. For example, if optimizers are located at 192.168.0.1 and at 192.168.1.1, it is necessary to add this entries to /etc/hosts:
 
-    192.168.0.1 o1
-    192.168.1.1 o2
+        192.168.0.1 o1
+        192.168.1.1 o2
 
 Otherwise, you have to modify server/proxy/conf/proxy.xml with the optimizers IP Addresses.
-Customize /etc/hosts of client with server IP Address:
-For example, if server is located at 192.168.100.1, it is necessary to add this entry to
-/etc/hosts:
-192.168.100.1 sta
+
+1. Customize /etc/hosts of client with server IP Address. For example, if server is located at 192.168.100.1, it is necessary to add this entry to /etc/hosts:
+
+        192.168.100.1 sta
+
 Otherwise, you have to modify server/html/props/views.properties with the server IP Address.
-7.
-Run statistics server with SoloWAN Dashboard:
-service apache2 restart
-./solowan-dashboard/server/proxy/bin/install.sh
-./solowan-dashboard/server/proxy/bin/statistics-proxy-service start
-8.
-Configuration file of Proxy Module (server/proxy/conf/proxy.xml)
-You can edit this file to process the data gathered by the collectors and send it to the clients. The
+
+1. Run statistics server with SoloWAN Dashboard:
+
+        service apache2 restart
+        ./solowan-dashboard/server/proxy/bin/install.sh
+        ./solowan-dashboard/server/proxy/bin/statistics-proxy-service start
+
+1. Configuration file of Proxy Module (server/proxy/conf/proxy.xml). You can edit this file to process the data gathered by the collectors and send it to the clients. The
 format of the XML file is the following:
 servers: Servers list.
 server: Server ID.
