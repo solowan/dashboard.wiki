@@ -10,11 +10,11 @@ Follow the next steps in the machines where OpenNOP-SoloWAN daemon runs to insta
 
    * For Debian / Ubuntu:
 
-        apt-get install nodejs sysstat
+           apt-get install nodejs sysstat
 
    * For RedHat / Fedora / CentOS:
 
-        yum install nodejs sysstat
+           yum install nodejs sysstat
 
     Copy scripts to install and read specifics flows in one optimizer (optimizer1):
 
