@@ -5,13 +5,13 @@ OpenNOP-SoloWAN is an enhanced version of the [Open Network Optimization Platfor
 
 SoloWAN is a project of the [Center for Open Middleware (COM)](http://www.centeropenmiddleware.com/) of [Universidad Politécnica de Madrid](http://www.upm.es) which aims to experiment with open-source based WAN optimization solutions.
 
-The table of contents is the following:
+### **Table of contents**
 
 1. Installation
 
-i. [Optimizers](dashboard-installation-optimizers)
+2. [Optimizers](dashboard-installation-optimizers)
 
-ii. [Server](dashboard-installation-server)
+2. [Server](dashboard-installation-server)
 
 1. [Views](dashboard-views)
 
