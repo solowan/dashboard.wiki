@@ -34,7 +34,7 @@ Follow the next steps in the machines where OpenNOP-SoloWAN daemon runs to insta
 
         `node ./solowan-dashboard/optimizers/management/management.js &`
 
-** Configuration file of Collector Module (optimizers/collector/conf/conf.json)**
+**Configuration file of Collector Module (optimizers/collector/conf/conf.json)**
 
 You can edit this file to gather other data that will be process by the server. The format of the JSON file is the following:
 
