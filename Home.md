@@ -10,7 +10,6 @@ SoloWAN is a project of the [Center for Open Middleware (COM)](http://www.center
 1. Installation
 
     2. [Optimizers](dashboard-installation-optimizers)
-
     2. [Server](dashboard-installation-server)
 
 1. [Views](dashboard-views)
