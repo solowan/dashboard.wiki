@@ -22,8 +22,7 @@ statistics from optimizers:
 1. Configure Apache Server:
 
         ln -sf /etc/apache2/mods-available/proxy.load /etc/apache2/mods-enabled/proxy.load
-        ln -sf /etc/apache2/mods-available/proxy_http.load /etc/apache2/mods-enabled
-/proxy_http.load
+        ln -sf /etc/apache2/mods-available/proxy_http.load /etc/apache2/mods-enabled/proxy_http.load
         echo "ProxyPass /o1_management http://o1:4001" >> /etc/apache2/apache2.conf
         echo "ProxyPass /o2_management http://o2:4001" >> /etc/apache2/apache2.conf
 
