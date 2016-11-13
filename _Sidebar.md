@@ -1,6 +1,6 @@
-**Dashboard content** ([home](Home))
+Return to [Solowan wiki home](https://github.com/solowan/solowan/wiki)
 
-[Solowan wiki home](https://github.com/solowan/solowan/wiki)
+**Dashboard content** ([home](Home))
 
 1. Installation
 
