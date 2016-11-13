@@ -1,52 +1,42 @@
-Installation (Server)
+# Installation (Server)
+
 Follow the next steps in the machine where you want to deploy SoloWAN Dashboard to view
 statistics from optimizers:
-Download code from git repository:
-git clone https://github.com/centeropenmiddleware/solowan-dashboard.git
-1.
-Install required packages:
-For Debian / Ubuntu:
-apt-get install apache2
-add-apt-repository ppa:openjdk-r/ppa
-apt-get update
-apt-get install openjdk-8-jdk
-2.
-Copy HTML code to Apache Server:
-cp -dr solowan-dashboard/server/html/* /var/www/html/
-3.
-Configure Apache Server:
-ln -sf /etc/apache2/mods-available/proxy.load /etc/apache2/mods-enabled/proxy.load
-ln -sf /etc/apache2/mods-available/proxy_http.load /etc/apache2/mods-enabled
+
+1. Download code from git repository:
+
+    git clone https://github.com/centeropenmiddleware/solowan-dashboard.git
+
+1. Install required packages:
+
+        # For Debian / Ubuntu:
+        apt-get install apache2
+        add-apt-repository ppa:openjdk-r/ppa
+        apt-get update
+        apt-get install openjdk-8-jdk
+
+1. Copy HTML code to Apache Server:
+
+    cp -dr solowan-dashboard/server/html/* /var/www/html/
+
+1. Configure Apache Server:
+
+    ln -sf /etc/apache2/mods-available/proxy.load /etc/apache2/mods-enabled/proxy.load
+    ln -sf /etc/apache2/mods-available/proxy_http.load /etc/apache2/mods-enabled
 /proxy_http.load
-echo "ProxyPass /o1_management http://o1:4001" >> /etc/apache2/apache2.conf
-echo "ProxyPass /o2_management http://o2:4001" >> /etc/apache2/apache2.conf
-4.
-Add the next line in VirtualHost section of /etc/apache2/sites-enabled/000-default.conf to
+    echo "ProxyPass /o1_management http://o1:4001" >> /etc/apache2/apache2.conf
+    echo "ProxyPass /o2_management http://o2:4001" >> /etc/apache2/apache2.conf
+
+1. Add the next line in VirtualHost section of /etc/apache2/sites-enabled/000-default.conf to
 enable CORS:
-Header set Access-Control-Allow-Origin "*"
-5.
-Customize /etc/hosts of server with optimizers IP Addresses:
-For example, if optimizers are located at 192.168.0.1 and at 192.168.1.1, it is necessary to
-6.
-centeropenmiddleware / solowan-dashboard
-Code Issues 0 Pull requests 0
-Pages 6
-Home
-Installation Optimizers
-Installation Server
-License
-References
-Views
-https://github.com/centeropenmiddleware/so
-Personal Open source Business Explore Pricing Blog Support This repository Search Sign in Sign up
-7 2 2
- Projects 0 Wiki Pulse Graphs
- Watch Star Fork
-Installation Server · centeropenmiddleware/solow... https://webcache.googleusercontent.com/search...
-1 de 3 13/11/16 02:01
-add this entries to /etc/hosts:
-192.168.0.1 o1
-192.168.1.1 o2
+
+    Header set Access-Control-Allow-Origin "*"
+
+1. Customize /etc/hosts of server with optimizers IP Addresses. For example, if optimizers are located at 192.168.0.1 and at 192.168.1.1, it is necessary to add this entries to /etc/hosts:
+
+    192.168.0.1 o1
+    192.168.1.1 o2
+
 Otherwise, you have to modify server/proxy/conf/proxy.xml with the optimizers IP Addresses.
 Customize /etc/hosts of client with server IP Address:
 For example, if server is located at 192.168.100.1, it is necessary to add this entry to
