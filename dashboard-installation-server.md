@@ -72,12 +72,15 @@ format of the XML file is the following:
 There are two examples of this configuration file: proxy.xml-1_pair_of_optimizers (default) and proxy.xml-3_pairs_of_optimizers.
 
 **Configuration file of HTML Module (server/html/props/views.properties)**
+
 You can edit this file to customize the dashboard that will be load in the client browser. The format
 of the file is the following:
-munin_history: View that shows the images that the Munin Server generates.
-statistic_online: View that shows statistics in real time, as much the resources information as
+
+* munin_history: View that shows the images that the Munin Server generates.
+* statistic_online: View that shows statistics in real time, as much the resources information as
 network traffic.
-management: View that allows you to execute commands remotely.
+* management: View that allows you to execute commands remotely.
+
 There are two examples of this configuration file: views.properties-1_pair_of_optimizers (default)
 Installation Server · centeropenmiddleware/solow... https://webcache.googleusercontent.com/search...
 2 de 3 13/11/16 02:01
