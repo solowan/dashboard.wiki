@@ -1,5 +1,7 @@
 ### Contents ([wiki home](Home))
 
+[Solowan wiki home](https://github.com/solowan/solowan/wiki)
+
 1. Installation
 
     2. [Optimizers](dashboard-installation-optimizers)
