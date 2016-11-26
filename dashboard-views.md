@@ -5,3 +5,7 @@
 # Global indicators
 
 ![](https://github.com/solowan/dashboard/blob/master/images/Statistics-GlobalIndicators.jpg?raw=true)
+
+# Flow traffic
+
+![](https://github.com/solowan/dashboard/blob/master/images/Statistics-FlowTraffic.jpg?raw=true)
