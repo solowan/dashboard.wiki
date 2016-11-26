@@ -9,3 +9,7 @@
 # Flow traffic
 
 ![](https://github.com/solowan/dashboard/blob/master/images/Statistics-FlowTraffic.jpg?raw=true)
+
+# Real time resources monitoring 
+
+![](https://github.com/solowan/dashboard/blob/master/images/RealTime-ResourcesMonitor.jpg?raw=true)
