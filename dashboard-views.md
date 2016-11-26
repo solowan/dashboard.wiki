@@ -14,6 +14,9 @@
 
 ![](https://github.com/solowan/dashboard/blob/master/images/RealTime-ResourcesMonitor.jpg?raw=true)
 
+# Munin indicators
+
+![](https://github.com/solowan/dashboard/blob/master/images/HistoricalData-MuninIndicators.jpg?raw=true)
 # Management console
 
 ![](https://github.com/solowan/dashboard/blob/master/images/Management-Console.jpg?raw=true)
