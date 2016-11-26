@@ -14,21 +14,21 @@ Follow the next steps in the machines where OpenNOP-SoloWAN daemon runs to insta
 
 1. Copy scripts to install and read specifics flows in one optimizer (optimizer1):
 
-      `cp ./solowan-dashboard/optimizers/optimizer1/* /usr/local/sbin/`
+      `cp ./dashboard/optimizers/optimizer1/* /usr/local/sbin/`
 
 1. Copy scripts to install and read specifics flows in another optimizer (optimizer2):
 
-    `cp ./solowan-dashboard/optimizers/optimizer2/* /usr/local/sbin/`
+    `cp ./dashboard/optimizers/optimizer2/* /usr/local/sbin/`
 
 1. Run collector and management modules:
 
         # For Debian/Ubuntu:
-        ./solowan-dashboard/optimizers/collector/server_io.js &
-        ./solowan-dashboard/optimizers/management/management.js &
+        ./dashboard/optimizers/collector/server_io.js &
+        ./dashboard/optimizers/management/management.js &
 
         # For RedHat/Fedora/CentOS:
-        node ./solowan-dashboard/optimizers/collector/server_io.js &
-        node ./solowan-dashboard/optimizers/management/management.js &
+        node ./dashboard/optimizers/collector/server_io.js &
+        node ./dashboard/optimizers/management/management.js &
 
 **Configuration file of Collector Module (optimizers/collector/conf/conf.json)**
 
