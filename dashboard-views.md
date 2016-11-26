@@ -13,3 +13,7 @@
 # Real time resources monitoring 
 
 ![](https://github.com/solowan/dashboard/blob/master/images/RealTime-ResourcesMonitor.jpg?raw=true)
+
+# Management console
+
+![](https://github.com/solowan/dashboard/blob/master/images/Management-Console.jpg?raw=true)
