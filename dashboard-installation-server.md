@@ -47,8 +47,8 @@ enable CORS:
 1. Run statistics server with SoloWAN Dashboard:
 
         service apache2 restart
-        ./solowan-dashboard/server/proxy/bin/install.sh
-        ./solowan-dashboard/server/proxy/bin/statistics-proxy-service start
+        ./dashboard/server/proxy/bin/install.sh
+        ./dashboard/server/proxy/bin/statistics-proxy-service start
 
 **Configuration file of Proxy Module (server/proxy/conf/proxy.xml)**
 
