@@ -17,7 +17,7 @@ statistics from optimizers:
 
 1. Copy HTML code to Apache Server:
 
-        cp -dr solowan-dashboard/server/html/* /var/www/html/
+        cp -dr dashboard/server/html/* /var/www/html/
 
 1. Configure Apache Server:
 
