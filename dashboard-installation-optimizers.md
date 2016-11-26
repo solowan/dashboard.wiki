@@ -4,7 +4,7 @@ Follow the next steps in the machines where OpenNOP-SoloWAN daemon runs to insta
 
 1. Download code from git repository:
 
-      `git clone https://github.com/centeropenmiddleware/solowan-dashboard.git`
+      `git clone https://github.com/solowan/dashboard.git`
 
 1. Install required packages:
     
